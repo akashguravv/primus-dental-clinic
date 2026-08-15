@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primus Dental Clinic- Creating Confident Smiles</title>
+    <meta name="description"
+        content="Premium dental care with 15+ years of excellence. Expert cosmetic dentistry, implants, and comprehensive oral health services.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="icon" type="image/x-icon" href="assets/tooth.png">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Outfit:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="page-loader" id="page-loader" aria-hidden="true">
+        <div class="loader-mark">
+            <span class="loader-ring"></span>
+            <span class="loader-tooth"></span>
+        </div>
+        <p class="loader-brand">Primus <em>Dental</em></p>
+        <div class="loader-bar"><span></span></div>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+    <div class="pointer-ring" id="pointer-ring" aria-hidden="true"></div>
+    <div class="pointer-dot" id="pointer-dot" aria-hidden="true"></div>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="ambient" aria-hidden="true">
+        <span class="orb orb-1"></span>
+        <span class="orb orb-2"></span>
+        <span class="orb orb-3"></span>
+    </div>
+
+    <!-- Navigation -->
+    <div>
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="#" class="logo">
+                    Primus <span class="logo-accent">Dental</span>
+                </a>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">HOME</a></li>
+                    <li><a href="#about" class="nav-link">ABOUT US</a></li>
+                    <li><a href="#services" class="nav-link">SERVICES</a></li>
+                    <li><a href="#gallery" class="nav-link">GALLERY</a></li>
+                    <li><a href="#testimonials" class="nav-link">TESTIMONIALS</a></li>
+                    <li><a href="#blog" class="nav-link">BLOG</a></li>
+                    <li><a href="#contact" class="nav-link"><button class="btn btn-primary">Contact</button></a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero" tabindex="0" aria-roledescription="carousel" aria-label="Hero highlights">
+            <div class="hero-track">
+
+                <!-- slide 1 -->
+                <div class="hero-container is-active">
+                    <div class="hero-content">
+                        <p class="hero-subtitle">Welcome to</p>
+                        <div class="hero-moto">
+                            <h1>PRIMUS <span class="logo-accent">Dental</span></h1>
+                            <span class="hero-subtitle2">WE CREATE CONFIDENT SMILES</span>
+                        </div>
+                        <p class="hero-description" id="typing-text">
+                            Experience premium dental treatments with state-of-the-art technology and compassionate
+                            care. Your smile is our passion.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="https://wa.me/919876543210?text=I%20want%20to%20book%20appointment"
+                                class="btn btn-primary magnetic">Book Appointment</a>
+                            <a href="#about" class="btn btn-secondary magnetic">Learn More</a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="assets/hero_section_bg.png" alt="Premium dental care at PRIMUS Dental" width="620"
+                            height="620">
+                    </div>
+                </div>
+
+                <!-- slide 2 -->
+                <div class="hero-container">
+                    <div class="hero-content">
+                        <p class="hero-subtitle">Why Choose Us?</p>
+                        <h1 class="heading-sm">Your Family Dentist <br />You Can Trust</h1>
+                        <p class="hero-description hero-description--list">
+                            <span class="feature reveal-stagger">Experienced Dentists</span>
+                            <span class="feature reveal-stagger">Implants Specialist</span>
+                            <span class="feature reveal-stagger">Digital X-Ray &amp; Modern Equipment</span>
+                            <span class="feature reveal-stagger">Pain-Free Treatments</span>
+                            <span class="feature reveal-stagger">Sterilized &amp; Safe Environment</span>
+                            <span class="feature reveal-stagger">Personalized Dental Care</span>
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#services" class="btn btn-primary">Our Services</a>
+                            <a href="#contact" class="btn btn-secondary">Contact Us</a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="assets/homeSmile.png" alt="Family smiling after dental treatment" width="2560"
+                            height="1920">
+                    </div>
+                </div>
+
+                <!-- slide 3 -->
+                <div class="hero-container">
+                    <div class="hero-content">
+                        <p class="hero-subtitle">Healthy Smile Starts Today</p>
+                        <h1 class="heading-sm">Complete Dental Solutions Under One Roof</h1>
+                        <p class="hero-description">
+                            Dental Implants • Teeth Whitening • Smile Makeovers • Braces &amp; Aligners • Root Canal
+                            Treatment • Pediatric Dentistry
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="https://wa.me/919876543210?text=Book%20Consultation" class="btn btn-primary">Free
+                                Consultation</a>
+                            <a href="#services" class="btn btn-secondary">Explore Services</a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="assets/hero_img_3.png" alt="Full range of dental treatments" width="612" height="437">
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- prev / next arrows -->
+            <button class="hero-arrow hero-arrow--prev" aria-label="Previous slide">
+                <svg viewBox="0 0 24 24">
+                    <path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="2.4"
+                        stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </button>
+            <button class="hero-arrow hero-arrow--next" aria-label="Next slide">
+                <svg viewBox="0 0 24 24">
+                    <path d="M9 18l6-6-6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </button>
+
+            <!-- progress dots -->
+            <div class="slider-dots" role="tablist" aria-label="Slide selector">
+                <span class="hero-dot active" role="tab" aria-selected="true" aria-label="Slide 1"></span>
+                <span class="hero-dot" role="tab" aria-selected="false" aria-label="Slide 2"></span>
+                <span class="hero-dot" role="tab" aria-selected="false" aria-label="Slide 3"></span>
+            </div>
+        </section>
+    </div>
+
+    <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+            <span>Dental Implants</span><span>Smile Makeovers</span><span>Pain-Free Care</span><span>Digital X-Ray</span><span>Teeth Whitening</span><span>Orthodontics</span><span>Root Canal</span><span>Pediatric Dentistry</span>
+            <span>Dental Implants</span><span>Smile Makeovers</span><span>Pain-Free Care</span><span>Digital X-Ray</span><span>Teeth Whitening</span><span>Orthodontics</span><span>Root Canal</span><span>Pediatric Dentistry</span>
+        </div>
+    </div>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stats-container">
+            <div class="stat-item fade-in">
+                <div class="stat-icon">
+                    <svg class="icon-svg" viewBox="0 0 24 24">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2" />
+                        <circle cx="10" cy="7" r="4" />
+                        <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                    </svg>
+                </div>
+                <div class="stat-number" data-target="500">0</div>
+                <div class="stat-label">Happy Patients</div>
+            </div>
+            <div class="stat-item fade-in">
+                <div class="stat-icon">
+                    <svg class="icon-svg" viewBox="0 0 24 24">
+                        <path d="M12 2 4 5v6c0 5 3.4 9 8 11 4.6-2 8-6 8-11V5z" />
+                        <polyline points="9 12 11 14 15 10" />
+                    </svg>
+                </div>
+                <div class="stat-number" data-target="100%">0</div>
+                <div class="stat-label">Success Rate (%)</div>
+            </div>
+            <div class="stat-item fade-in">
+                <div class="stat-icon">
+                    <svg class="icon-svg" viewBox="0 0 24 24">
+                        <path d="M8 21h8" />
+                        <path d="M12 17v4" />
+                        <path d="M7 4h10v4a5 5 0 0 1-10 0z" />
+                        <path d="M7 5H4v1a4 4 0 0 0 4 4" />
+                        <path d="M17 5h3v1a4 4 0 0 1-4 4" />
+                    </svg>
+                </div>
+                <div class="stat-number" data-target="5">0</div>
+                <div class="stat-label">Years of Excellence</div>
+            </div>
+            <div class="stat-item fade-in">
+                <div class="stat-icon">
+                    <svg class="icon-svg" viewBox="0 0 24 24">
+                        <rect x="3" y="4" width="18" height="16" rx="2" />
+                        <path d="M3 9h18" />
+                        <path d="M9 4v5" />
+                        <path d="M15 4v5" />
+                        <path d="M8 13h3v3H8z" />
+                    </svg>
+                </div>
+                <div class="stat-number" data-target="8">0</div>
+                <div class="stat-label">Expert Staff</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-header fade-in">
+            <p class="section-subtitle">About Primus Dental</p>
+            <h2 class="section-title">Excellence in Dental Care Since 2020</h2>
+            <p class="section-description">We are committed to providing exceptional dental care with a personal touch,
+                using the latest technology and techniques.</p>
+        </div>
+        <div class="about-container">
+            <div class="about-image fade-in">
+                <img src="assets/mission-img.jpg" alt="Primus Dental clinic interior" loading="lazy">
+                <div class="about-badge">
+                    <span class="about-badge-number">5+</span>
+                    <span class="about-badge-text">Years Experience</span>
+                </div>
+            </div>
+            <div class="about-content fade-in">
+                <h3>Our Mission</h3>
+                <p>At Primus Dental, our mission is to provide comprehensive, patient-centered dental care in a
+                    comfortable and welcoming environment. We believe in building long-lasting relationships with our
+                    patients based on trust, excellence, and genuine care.</p>
+                <p>Founded in 2020, we have grown to become one of the most trusted dental practices in the region,
+                    serving thousands of satisfied patients with cutting-edge treatments and compassionate service.</p>
+
+                <div class="about-values">
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <svg class="icon-svg" viewBox="0 0 24 24">
+                                <path d="m6 3 12 0 3 5-9 13L3 8Z" />
+                                <path d="M3 8h18" />
+                                <path d="m9 3-3 5 6 13 6-13-3-5" />
+                            </svg>
+                        </div>
+                        <div class="value-text">
+                            <h4>Quality Care</h4>
+                            <p>Highest standards in every treatment</p>
+                        </div>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <svg class="icon-svg" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 22s8-4.5 8-11.5A5.5 5.5 0 0 0 12 7a5.5 5.5 0 0 0-8 3.5C4 17.5 12 22 12 22z" />
+                            </svg>
+                        </div>
+                        <div class="value-text">
+                            <h4>Integrity</h4>
+                            <p>Honest and transparent practice</p>
+                        </div>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <svg class="icon-svg" viewBox="0 0 24 24">
+                                <path d="M13 2 3 14h7l-1 8 10-12h-7z" />
+                            </svg>
+                        </div>
+                        <div class="value-text">
+                            <h4>Innovation</h4>
+                            <p>Latest dental technology</p>
+                        </div>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <svg class="icon-svg" viewBox="0 0 24 24">
+                                <path
+                                    d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z" />
+                            </svg>
+                        </div>
+                        <div class="value-text">
+                            <h4>Patient First</h4>
+                            <p>Your comfort is our priority</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team">
+        <div class="section-header fade-in">
+            <p class="section-subtitle">Our Expert Team</p>
+            <h2 class="section-title">Meet Our Dental Professionals</h2>
+            <p class="section-description">Our team of experienced dentists and specialists are dedicated to your oral
+                health.</p>
+        </div>
+        <section class="doctor-profile" onclick="openTeamModal('priyanka')">
+
+    <div class="doctor-photo">
+        <img src="assets/member-1.webp" alt="Dr. Priyanka Nawale">
+        <div class="photo-glow"></div>
+    </div>
+
+    <div class="doctor-content">
+
+        <span class="doctor-label">MEET OUR DENTIST</span>
+
+        <h1>Dr. Priyanka Nawale</h1>
+
+        <h3>Chief Dentist & Founder</h3>
+
+        <div class="doctor-line"></div>
+
+        <div class="doctor-experience">
+            <strong>7+</strong>
+            <span>Years of Experience</span>
+        </div>
+
+        <p>
+            Specializing in cosmetic dentistry and smile makeovers
+            with a passion for creating beautiful, healthy smiles.
+        </p>
+
+        <button class="doctor-btn magnetic" type="button">
+            View Full Profile
+            <span>→</span>
+        </button>
+
+    </div>
+
+</section>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="section-header fade-in">
+            <p class="section-subtitle">Our Services</p>
+            <h2 class="section-title">Comprehensive Dental Solutions</h2>
+            <p class="section-description">From preventive care to advanced treatments, we offer a full range of dental
+                services.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card fade-in tilt-card">
+                <div class="service-image" style="background-image: url('assets/dental_implant.jpg');"></div>
+                <div class="service-content">
+                    <h3 class="service-name">Dental Implants</h3>
+                    <p class="service-description">Permanent solution for missing teeth that look and feel natural,
+                        restoring your smile's functionality.</p>
+                    <a href="#" class="service-btn" onclick="openServiceModal('implants'); return false;">Learn More
+                        →</a>
+                </div>
+            </div>
+            <div class="service-card fade-in tilt-card">
+                <div class="service-image" style="background-image: url('assets/cosmetic_dentistry.jpg');"></div>
+                <div class="service-content">
+                    <h3 class="service-name">Cosmetic Dentistry</h3>
+                    <p class="service-description">Transform your smile with veneers, bonding, and aesthetic treatments
+                        for a confident appearance.</p>
+                    <a href="#" class="service-btn" onclick="openServiceModal('cosmetic'); return false;">Learn More
+                        →</a>
+                </div>
+            </div>
+            <div class="service-card fade-in tilt-card">
+                <div class="service-image" style="background-image: url('assets/root_canal_implant.jpg');"></div>
+                <div class="service-content">
+                    <h3 class="service-name">Root Canal Treatment</h3>
+                    <p class="service-description">Advanced endodontic care to save infected teeth with modern,
+                        pain-free procedures.</p>
+                    <a href="#" class="service-btn" onclick="openServiceModal('rootcanal'); return false;">Learn More
+                        →</a>
+                </div>
+            </div>
+            <div class="service-card fade-in tilt-card">
+                <div class="service-image" style="background-image: url('assets/orthro-dental.jpg');"></div>
+                <div class="service-content">
+                    <h3 class="service-name">Orthodontics</h3>
+                    <p class="service-description">Braces and clear aligners to straighten teeth and perfect your bite
+                        for optimal oral health.</p>
+                    <a href="#" class="service-btn" onclick="openServiceModal('orthodontics'); return false;">Learn More
+                        →</a>
+                </div>
+            </div>
+            <div class="service-card fade-in tilt-card">
+                <div class="service-image" style="background-image: url('assets/teeth-whitening.jpg');"></div>
+                <div class="service-content">
+                    <h3 class="service-name">Teeth Whitening</h3>
+                    <p class="service-description">Professional whitening treatments for a brighter, more radiant smile
+                        in just one visit.</p>
+                    <a href="#" class="service-btn" onclick="openServiceModal('whitening'); return false;">Learn More
+                        →</a>
+                </div>
+            </div>
+            <div class="service-card fade-in tilt-card">
+                <div class="service-image" style="background-image: url('assets/regular-checkups.jpg');"></div>
+                <div class="service-content">
+                    <h3 class="service-name">Preventive Care</h3>
+                    <p class="service-description">Regular checkups, cleanings, and preventive treatments to maintain
+                        optimal oral health.</p>
+                    <a href="#" class="service-btn" onclick="openServiceModal('preventive'); return false;">Learn More
+                        →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="section-header fade-in">
+            <p class="section-subtitle">Our Work</p>
+            <h2 class="section-title">Smile Transformations</h2>
+            <p class="section-description">See the amazing results we've achieved for our patients.</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item fade-in" data-after="assets/after-1.jpeg" data-before="assets/before-1.jpeg"
+                style="--after: url('assets/after-1.jpeg'); --before: url('assets/before-1.jpeg'); background-image: url('assets/after-1.jpeg');" onclick="openGalleryModal(this)">
+                <div class="gallery-overlay">
+                    <span class="gallery-text">View Transformation</span>
+                </div>
+            </div>
+            <div class="gallery-item fade-in" data-after="assets/after-2.jpeg" data-before="assets/before-2.jpeg"
+                style="--after: url('assets/after-2.jpeg'); --before: url('assets/before-2.jpeg'); background-image: url('assets/after-2.jpeg');" onclick="openGalleryModal(this)">
+                <div class="gallery-overlay">
+                    <span class="gallery-text">View Transformation</span>
+                </div>
+            </div>
+            <div class="gallery-item fade-in" data-after="assets/after-3.jpeg" data-before="assets/before-3.jpeg"
+                style="--after: url('assets/after-3.jpeg'); --before: url('assets/before-3.jpeg'); background-image: url('assets/after-3.jpeg');" onclick="openGalleryModal(this)">
+                <div class="gallery-overlay">
+                    <span class="gallery-text">View Transformation</span>
+                </div>
+            </div>
+            <div class="gallery-item fade-in" data-after="assets/after-4.jpeg" data-before="assets/before-4.jpeg"
+                style="--after: url('assets/after-4.jpeg'); --before: url('assets/before-4.jpeg'); background-image: url('assets/after-4.jpeg');" onclick="openGalleryModal(this)">
+                <div class="gallery-overlay">
+                    <span class="gallery-text">View Transformation</span>
+                </div>
+            </div>
+            <div class="gallery-item fade-in" data-after="assets/after-5.jpeg" data-before="assets/brefore-5.jpeg"
+                style="--after: url('assets/after-5.jpeg'); --before: url('assets/brefore-5.jpeg'); background-image: url('assets/after-5.jpeg');" onclick="openGalleryModal(this)">
+                <div class="gallery-overlay">
+                    <span class="gallery-text">View Transformation</span>
+                </div>
+            </div>
+            <div class="gallery-item fade-in" data-after="assets/after-6.jpeg" data-before="assets/before-6.jpeg"
+                style="--after: url('assets/after-6.jpeg'); --before: url('assets/before-6.jpeg'); background-image: url('assets/after-6.jpeg');" onclick="openGalleryModal(this)">
+                <div class="gallery-overlay">
+                    <span class="gallery-text">View Transformation</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="section-header fade-in">
+            <p class="section-subtitle">Patient Reviews</p>
+            <h2 class="section-title">What Our Patients Say</h2>
+            <p class="section-description">Real stories from real patients about their experiences.</p>
+        </div>
+        <div class="testimonials-slider fade-in">
+            <div class="testimonials-track">
+                <div class="testimonial-card">
+                    <div class="stars" aria-label="5 out of 5 stars">
+                        <svg class="icon-svg" viewBox="0 0 24 24">
+                            <path d="M12 2 15 9l7 1-5 5 1.5 7L12 18.5 5.5 22 7 15 2 10l7-1z" />
+                        </svg>
+                        <svg class="icon-svg" viewBox="0 0 24 24">
+                            <path d="M12 2 15 9l7 1-5 5 1.5 7L12 18.5 5.5 22 7 15 2 10l7-1z" />
+                        </svg>
+                        <svg class="icon-svg" viewBox="0 0 24 24">
+                            <path d="M12 2 15 9l7 1-5 5 1.5 7L12 18.5 5.5 22 7 15 2 10l7-1z" />
+                        </svg>
+                        <svg class="icon-svg" viewBox="0 0 24 24">
+                            <path d="M12 2 15 9l7 1-5 5 1.5 7L12 18.5 5.5 22 7 15 2 10l7-1z" />
+                        </svg>
+                        <svg class="icon-svg" viewBox="0 0 24 24">
+                            <path d="M12 2 15 9l7 1-5 5 1.5 7L12 18.5 5.5 22 7 15 2 10l7-1z" />
+                        </svg>
+                    </div>
+                    <p class="testimonial-text">"My experience with Dr. was very positive. She is a great listener and
+                        took the time to understand my concerns. She explained things clearly and I felt heard and
+                        validated. I would highly recommend her."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SP</div>
+                        <div class="author-info">
+                            <h4>Santosh Parshetty</h4>
+                            <p>Denatal Implant Patient</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars" aria-label="5 out of 5 stars">
+                        <svg class="icon-svg" viewBox="0 0 24 24">
+                            <path d="M12 2 15 9l7 1-5 5 1.5 7L12 18.5 5.5 22 7 15 2 10l7-1z" />
+                        </svg>
+                        <svg class="icon-svg" viewBox="0 0 24 24">
+                            <path d="M12 2 15 9l7 1-5 5 1.5 7L12 18.5 5.5 22 7 15 2 10l7-1z" />
+                        </svg>
+                        <svg class="icon-svg" viewBox="0 0 24 24">
+                            <path d="M12 2 15 9l7 1-5 5 1.5 7L12 18.5 5.5 22 7 15 2 10l7-1z" />
+                        </svg>
+                        <svg class="icon-svg" viewBox="0 0 24 24">
+                            <path d="M12 2 15 9l7 1-5 5 1.5 7L12 18.5 5.5 22 7 15 2 10l7-1z" />
+                        </svg>
+                        <svg class="icon-svg" viewBox="0 0 24 24">
+                            <path d="M12 2 15 9l7 1-5 5 1.5 7L12 18.5 5.5 22 7 15 2 10l7-1z" />
+                        </svg>
+                    </div>
+                    <p class="testimonial-text">"The staff were friendly, creating a welcoming atmosphere. The
+                        cleanliness and hygiene standards were impressive, ensuring a comfortable environment. The
+                        doctor demonstrated patience and kindness, making the overall experience reassuring. I
+                        appreciate the high level of care provided by the hospital and would recommend it to others"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">PC</div>
+                        <div class="author-info">
+                            <h4>Pragya Chauhan</h4>
+                            <p>Dental Patient</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars" aria-label="5 out of 5 stars">
+                        <svg class="icon-svg" viewBox="0 0 24 24">
+                            <path d="M12 2 15 9l7 1-5 5 1.5 7L12 18.5 5.5 22 7 15 2 10l7-1z" />
+                        </svg>
+                        <svg class="icon-svg" viewBox="0 0 24 24">
+                            <path d="M12 2 15 9l7 1-5 5 1.5 7L12 18.5 5.5 22 7 15 2 10l7-1z" />
+                        </svg>
+                        <svg class="icon-svg" viewBox="0 0 24 24">
+                            <path d="M12 2 15 9l7 1-5 5 1.5 7L12 18.5 5.5 22 7 15 2 10l7-1z" />
+                        </svg>
+                        <svg class="icon-svg" viewBox="0 0 24 24">
+                            <path d="M12 2 15 9l7 1-5 5 1.5 7L12 18.5 5.5 22 7 15 2 10l7-1z" />
+                        </svg>
+                        <svg class="icon-svg" viewBox="0 0 24 24">
+                            <path d="M12 2 15 9l7 1-5 5 1.5 7L12 18.5 5.5 22 7 15 2 10l7-1z" />
+                        </svg>
+                    </div>
+                    <p class="testimonial-text">
+                        "A clinic with an attentive and accommodating staff.
+                        Great dental care provided with regular follow ups.
+                        I appreciate Doctor's professional approach and explaining the procedure for the treatment while
+                        patiently listening to all the doubts I had."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">PJ</div>
+                        <div class="author-info">
+                            <h4>PRATIK JEVE (SHUNYAinFINITY)</h4>
+                            <p>Dental Patient</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars" aria-label="5 out of 5 stars">
+                        <svg class="icon-svg" viewBox="0 0 24 24">
+                            <path d="M12 2 15 9l7 1-5 5 1.5 7L12 18.5 5.5 22 7 15 2 10l7-1z" />
+                        </svg>
+                        <svg class="icon-svg" viewBox="0 0 24 24">
+                            <path d="M12 2 15 9l7 1-5 5 1.5 7L12 18.5 5.5 22 7 15 2 10l7-1z" />
+                        </svg>
+                        <svg class="icon-svg" viewBox="0 0 24 24">
+                            <path d="M12 2 15 9l7 1-5 5 1.5 7L12 18.5 5.5 22 7 15 2 10l7-1z" />
+                        </svg>
+                        <svg class="icon-svg" viewBox="0 0 24 24">
+                            <path d="M12 2 15 9l7 1-5 5 1.5 7L12 18.5 5.5 22 7 15 2 10l7-1z" />
+                        </svg>
+                        <svg class="icon-svg" viewBox="0 0 24 24">
+                            <path d="M12 2 15 9l7 1-5 5 1.5 7L12 18.5 5.5 22 7 15 2 10l7-1z" />
+                        </svg>
+                    </div>
+                    <p class="testimonial-text">
+                        "Very good service, the way doctor treated is so nice as she solved all query.
+                        Experience with this clinic is good."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SJ</div>
+                        <div class="author-info">
+                            <h4>Sayali Jeve</h4>
+                            <p>Dental Patient</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog">
+        <div class="section-header fade-in">
+            <p class="section-subtitle">Latest News</p>
+            <h2 class="section-title">Dental Health Insights</h2>
+            <p class="section-description">Stay informed with our latest articles and dental health tips.</p>
+        </div>
+        <div class="blog-grid">
+            <div class="blog-card fade-in">
+                <div class="blog-image">
+                    <svg class="icon-svg" viewBox="0 0 24 24">
+                        <rect x="3" y="4" width="18" height="16" rx="2" />
+                        <path d="M7 8h10M7 12h10M7 16h6" />
+                    </svg>
+                </div>
+                <div class="blog-content">
+                    <p class="blog-date">February 5, 2026</p>
+                    <h3 class="blog-title">5 Benefits of Regular Dental Checkups</h3>
+                    <p class="blog-excerpt">Discover why maintaining regular dental visits is crucial for your overall
+                        health and well-being, from early detection to preventive care.</p>
+                    <a href="https://www.sciencedaily.com/news/health_medicine/dentistry/" class="blog-link">Read More
+                        →</a>
+                </div>
+            </div>
+            <div class="blog-card fade-in">
+                <div class="blog-image">
+                    <svg class="icon-svg" viewBox="0 0 24 24">
+                        <path d="M12 21c-3-3-8-6.5-8-11a5 5 0 0 1 8-4 5 5 0 0 1 8 4c0 4.5-5 8-8 11z" />
+                        <path d="M12 8v6" />
+                    </svg>
+                </div>
+                <div class="blog-content">
+                    <p class="blog-date">January 28, 2026</p>
+                    <h3 class="blog-title">Understanding Dental Implants: A Complete Guide</h3>
+                    <p class="blog-excerpt">Everything you need to know about dental implants, from the procedure to
+                        recovery and long-term care for your new smile.</p>
+                    <a href="https://www.sciencedaily.com/news/health_medicine/dentistry/" class="blog-link">Read More
+                        →</a>
+                </div>
+            </div>
+            <div class="blog-card fade-in">
+                <div class="blog-image">
+                    <svg class="icon-svg" viewBox="0 0 24 24">
+                        <path
+                            d="M12 3v3M12 18v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M3 12h3M18 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1" />
+                    </svg>
+                </div>
+                <div class="blog-content">
+                    <p class="blog-date">January 15, 2026</p>
+                    <h3 class="blog-title">How to Maintain Your Bright White Smile</h3>
+                    <p class="blog-excerpt">Expert tips and tricks for keeping your teeth white and healthy after
+                        professional whitening treatments.</p>
+                    <a href="https://www.sciencedaily.com/news/health_medicine/dentistry/" class="blog-link">Read More
+                        →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="cta-content fade-in">
+            <h2>Ready to Start Your Smile Journey?</h2>
+            <p>Book a consultation with our team and take the first step toward a healthier, more confident smile.</p>
+            <div class="cta-buttons">
+                <a href="https://wa.me/919876543210?text=I%20want%20to%20book%20appointment"
+                    class="btn btn-primary magnetic">Book Appointment</a>
+                <a href="tel:+918668237179" class="btn btn-secondary magnetic">Call +91-86682 37179</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-header fade-in">
+            <p class="section-subtitle">Get In Touch</p>
+            <h2 class="section-title">Schedule Your Appointment</h2>
+            <p class="section-description">We're here to answer your questions and book your visit.</p>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info fade-in">
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <svg class="icon-svg" viewBox="0 0 24 24">
+                            <path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z" />
+                            <circle cx="12" cy="10" r="2.5" />
+                        </svg>
+                    </div>
+                    <div class="contact-details">
+                        <h3>Visit Us</h3>
+                        <p>At Empire Estate Bhaiya chowk, towards, Ramlal chowk, near KOTNIS smarak, Railway lines,
+                            Solapur, Maharashtra 413001
+                        </p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <svg class="icon-svg" viewBox="0 0 24 24">
+                            <path
+                                d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z" />
+                        </svg>
+                    </div>
+                    <div class="contact-details">
+                        <h3>Call Us</h3>
+                        <p>
+                            +91-86682 37179<br>Mon - Sat: 8am - 6pm
+                        </p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <svg class="icon-svg" viewBox="0 0 24 24">
+                            <rect x="2" y="4" width="20" height="16" rx="2" />
+                            <path d="m2 6 10 7 10-7" />
+                        </svg>
+                    </div>
+                    <div class="contact-details">
+                        <h3>Email Us</h3>
+                        <p>primusclininc@gmail.com</p>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <div class="map-placeholder">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d391.06996619815527!2d75.89462965234836!3d17.66987594056466!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc5d11ca8d29743%3A0xb40ee2b9318d869d!2sPrimus%20Dental%20Clinic%20Dr.%20Priyanka%20Nawale!5e0!3m2!1sen!2sin!4v1785595231725!5m2!1sen!2sin"
+                            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form fade-in">
+                <form onsubmit="submitForm(event)">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit-btn magnetic" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-about">
+                <h3>Primus Dental</h3>
+                <p>Creating confident smiles with excellence, integrity, and compassionate care since 2008.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Facebook">
+                        <svg class="icon-svg" viewBox="0 0 24 24">
+                            <path
+                                d="M14 9V6.5c0-.8.5-1.2 1.2-1.2H17V2h-2.6C11.7 2 10 3.6 10 6.3V9H7v3h3v10h4V12h2.8l.4-3H14z"
+                                fill="currentColor" stroke="none" />
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Instagram">
+                        <svg class="icon-svg" viewBox="0 0 24 24">
+                            <rect x="3" y="3" width="18" height="18" rx="5" />
+                            <circle cx="12" cy="12" r="4" />
+                            <circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none" />
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Twitter / X">
+                        <svg class="icon-svg" viewBox="0 0 24 24">
+                            <path d="M4 4l16 16M20 4 4 20" />
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="LinkedIn">
+                        <svg class="icon-svg" viewBox="0 0 24 24">
+                            <rect x="3" y="3" width="18" height="18" rx="2" />
+                            <path
+                                d="M7.5 10v7M7.5 7v.01M12 17v-4.5c0-1.4 1-2.5 2.3-2.5S16.5 11.1 16.5 12.5V17M12 12.5V17" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#services">Dental Implants</a></li>
+                    <li><a href="#services">Cosmetic Dentistry</a></li>
+                    <li><a href="#services">Orthodontics</a></li>
+                    <li><a href="#services">Teeth Whitening</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a>+91-86682 37179</a></li>
+                    <li><a href="mailto:info@serenitydental.com">primusclininc@gmail.com</a></li>
+                    <li><a href="https://wa.me/917757820134?text=I%20want%20to%20book%20appointment">Book
+                            Appointment</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p style="color: white;">&copy; 2026 Primus Dental. All rights reserved. | Designed with care for your
+                smile.</p>
+        </div>
+    </footer>
+
+    <!-- Modals Container -->
+    <div id="modal-container"></div>
+
+    <a class="whatsapp-fab magnetic" href="https://wa.me/919876543210?text=I%20want%20to%20book%20appointment" aria-label="Book on WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M20.5 3.5A11 11 0 0 0 2.1 17.7L1 23l5.4-1.1A11 11 0 1 0 20.5 3.5zm-8.5 17a9.1 9.1 0 0 1-4.6-1.3l-.33-.2-3.2.66.68-3.12-.21-.34A9.1 9.1 0 1 1 12 20.5zm5-6.8c-.27-.14-1.6-.79-1.85-.88s-.43-.14-.61.14-.7.88-.86 1.06-.32.2-.59.07a7.4 7.4 0 0 1-2.18-1.35 8.2 8.2 0 0 1-1.5-1.87c-.16-.27 0-.42.12-.55.12-.12.27-.32.4-.48s.18-.27.27-.45.05-.34-.02-.48-.61-1.47-.84-2.01c-.22-.53-.45-.46-.61-.47h-.52c-.18 0-.48.07-.73.34s-.96.94-.96 2.3.98 2.67 1.12 2.85 1.93 2.95 4.68 4.13c.65.28 1.16.45 1.56.58.65.2 1.25.18 1.72.11.52-.08 1.6-.65 1.83-1.28.22-.63.22-1.17.16-1.28-.07-.11-.25-.18-.52-.32z"/>
+        </svg>
+        <span>Chat</span>
+    </a>
+
+</body>
+</html>
